@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="title">Form about Web-Devlopment</h1>
+        <p id="description">Tell us your likes and dislikes about Web-Devlopment </p>
+    </header>
+    <form class="form-container" id="survey-form">
+        <div class="form-content">
+            <label for="name" id="name-label">Name</label>
+           <input type="text" id="name" placeholder="Enter your name" class="input-fields" required>
+        </div>
+        <div class="form-content">
+            <label for="email" id="email-label">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" class="input-fields" required>
+        </div>
+        <div class="form-content">
+            <label for="number" id="number-label">Age <small>(optional)</small></label>
+            <input type="number" id="number" placeholder="Age" class="input-fields" min="12" max="99" value="age">
+        </div>
+        <div class="form-content">
+            <label for="dropdown">Tell About Your Profession</label>
+            <select name="" id="dropdown" class="input-fields">
+                <option name="Select" value="Select">Select</option>
+                <option name="student" value="student">Student</option>
+                <option name="student" value="student">Employee</option>
+                <option name="business-Owner" value="business-Owner">Business Owner</option>
+                <option name="house-wife" value="house-wife">House Wife</option>
+            </select>
+        </div>
+        <div class="form-content">
+            <p>How Did you Here about Web-Devlopment?</p>
+            <label for="Youtube"><input type="radio" name="youtube" value="youtube" id="Youtube" checked> From Youtube
+            </label>
+            <label for="Collage"><input type="radio" name="collage" value="collage" id="Collage"> From Your Collage
+            </label>
+            <label for="Friends"><input type="radio" name="friends" value="friends" id="Friends"> From your Friends
+            </label>
+        </div>
+
+        <div class="form-content">
+            <label for="dropdown">What you like the most about Web-Devlopment?</label>
+
+            <select name="" id="dropdown" class="input-fields">
+                <option value="">Select</option>
+                <option value="Greate Learnings">Greate Learnings</option>
+                <option value="East to Master">Easy to Master</option>
+                <option value="In Demand">In Demand</option>
+                <option value="Lots of Opportunity">Lots of Opportunity</option>
+                <option value="Good Salaries">Good Salaries</option>
+            </select>
+        </div>
+     <div class="form-content check-box">
+            <p>Which Languages or Frameworks you know in Web-Devlopment?<small>(Ckeck all you know)</small></p>
+            <label for="html"><input type="checkbox" value="html"  id="html" checked>HTML</label>
+            <label for="css"><input type="checkbox" value="css"  id="css">CSS</label>
+            <label for="jvascript"><input type="checkbox" value="jvascript"  id="jvascript">Jvascript</label>
+            <label for="react"><input type="checkbox" value="react"  id="react">React.js</label>
+            <label for="anguler"><input type="checkbox" value="anguler"  id="anguler">Angular.js</label>
+            <label for="view"><input type="checkbox" value="view"  id="view">view.js</label>
+            <label for="node"><input type="checkbox" value="node"  id="node">Node.js</label>
+            <label for="express"><input type="checkbox" value="express"  id="express">Express.js</label>
+            <label for="mongodb"><input type="checkbox" value="mongodb"  id="mongodb">Mongo.DB</label>
+        </div>
+        <div class="form-content">
+            <label for="comment">Tell us your thots about Web-Devlopment :</label>
+            <textarea name="comment" id="comment" placeholder="Enter your comment here"></textarea>
+        </div>
+        <div class="form-content">
+            <button id="submit">Submit</button>
+        </div>
+    </form>
+</body>
+
+</html>
